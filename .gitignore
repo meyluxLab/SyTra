@@ -1,0 +1,29 @@
+# Windows / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+publish/
+publish-all/
+publish-x64/
+publish-x86/
+installer/
+*.pdb
+
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+captures/
+*.iml
+*.hprof
+.cxx/
+
+# Secrets & Compiled Binaries (uploaded via GitHub Releases instead)
+*.jks
+*.keystore
+*.apk
+*.aab

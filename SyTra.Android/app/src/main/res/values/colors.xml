@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg">#071316</color>
+    <color name="card_bg">#0D1E22</color>
+    <color name="subcard_bg">#081417</color>
+    <color name="border_color">#1A3238</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#6B8B94</color>
+    <color name="accent">#00A878</color>
+    <color name="accent_soft">#0C2E26</color>
+    <color name="danger">#F43F5E</color>
+    <color name="btn_secondary">#13292F</color>
+</resources>
